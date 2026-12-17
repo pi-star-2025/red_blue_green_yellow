@@ -16,7 +16,7 @@ You would be entranced by the carbons in your eyes, like two spirals staring daz
 
 …
 
-Moonshot project for 2030-2040 to create a VR app with binary coding.
+Moonshot project for 2030-2040 to create a VR app with binary computing.
 
 …
 
